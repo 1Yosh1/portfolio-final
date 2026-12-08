@@ -1,0 +1,58 @@
+# Eyoas Zewd — Full-Stack Engineer & Security Architect (3D Portfolio & Archive)
+
+> Interactive low-poly 3D workstation and vintage archive cabinet portfolio for Eyoas Zewd, a Full-Stack Engineer and Security Architect building high-fidelity web interfaces, cryptographic authentication simulators, Rust/Go systems, and explainable AI pipelines.
+
+## Profile
+
+- **Name:** Eyoas Zewd
+- **Role:** Full-Stack Engineer & Security Architect
+- **Location:** Ethiopia / Italy
+- **Education:** B.Sc. Computer Science, University of Catania (2022 – Present)
+- **Languages:** English, Italian, Amharic
+- **GitHub:** https://github.com/1Yosh1
+- **LinkedIn:** https://linkedin.com/in/eyoas-zewd
+
+## Technical Capabilities (Drawer 2 — SKILLS)
+
+- **Frontend & 3D:** React 19, Next.js 16 (App Router), Three.js, React Three Fiber (R3F), GSAP 3, Zustand, Tailwind CSS v4, Vanilla CSS, TypeScript
+- **Backend & Systems:** Go (Golang), Rust, Spring Boot, Node.js, REST APIs, WebSockets
+- **Security:** WebAuthn / FIDO2, TOTP Multi-Factor Authentication, OAuth 2.0, Rate Limiting, Threat Modeling
+- **Data & AI:** Python, PyTorch / TorchGeo, Copernicus Sentinel-2 Remote Sensing, scikit-learn, XGBoost, SHAP Explainability, NLP / Transformers
+- **DevOps & QA:** Docker, Docker Compose, Playwright E2E, GitHub Actions, Linux, Nginx
+- **Databases:** PostgreSQL, Supabase, MySQL, SQLite, IoT Sensor Data Pipelines
+
+## Featured Projects & Demos (Drawer 1 — PROJECTS)
+
+- **The Yoz Shop** (`Full-Stack / 3D E-Commerce`): Interactive 3D skateboard customizer, deck builder, dynamic physics interactions, and headless catalog (`Next.js`, `Three.js`, `GSAP`, `Zustand`). Repo: https://github.com/1Yosh1/YozShop
+- **Medo Spa** (`Full-Stack / Healthcare Portal`): Luxury wellness sanctuary booking portal and management CRM with inertia scrolling and Supabase (`Next.js`, `Supabase`, `Lenis`, `Playwright`). Repo: https://github.com/1Yosh1/medo-spa
+- **Essenza Moda Capelli** (`Frontend / Luxury Salon Flagship`): Salon digital flagship with responsive booking paths and Playwright E2E tests (`React 19`, `Vite`, `TypeScript`). Repo: https://github.com/1Yosh1/essenza-moda-capelli
+- **Discover Messina** (`Frontend / Cultural Tourism`): Interactive cultural guide to landmarks, Sicilian culinary spots, and coastal tours in the Strait of Messina (`React 19`, `Vite`, `TypeScript`). Repo: https://github.com/1Yosh1/DiscoverMessina
+- **CommandHelp** (`Systems / Rust CLI Tool`): High-performance Rust TUI and AI-assisted CLI helper for shell suggestions and syntax lookups (`Rust`, `Ratatui`, `Crossterm`, `Tokio`, `SQLite`). Repo: https://github.com/1Yosh1/commandhelp
+- **GEOINT Underutilized Land** (`Geospatial AI / Remote Sensing`): 4-tab geospatial intelligence dashboard using Sentinel-2 multispectral imagery and transfer learning to detect underutilized arable land in Sicily and Ethiopia (`Python`, `PyTorch / TorchGeo`, `FastAPI`). Repo: https://github.com/1Yosh1/geoint-underutilized-land
+- **La Locanda Dei Mori** (`Frontend / Branding`): Sicilian restaurant digital branding and dynamic QR-menu system with Schema.org and WCAG 2.1 AA compliance (`Next.js`, `Vanilla CSS`). Repo: https://github.com/1Yosh1/LocandaDeiMori-Website
+- **SecureGame Simulator & SecureGame Core** (`Backend / Security`): Educational MFA simulator (TOTP & WebAuthn) and reusable discrete-event security simulation engine (`Go`, `Spring Boot`, `Docker Compose`). Repos: https://github.com/1Yosh1/securegame | https://github.com/1Yosh1/SecureGame-Core
+- **Nails by Bevvlen** (`Web / Studio Booking`): Nail artistry showcase and real-time client appointment booking platform (`Next.js`, `Supabase`, `TypeScript`). Repo: https://github.com/1Yosh1/bevvlen
+- **Applied AI & Data Demos:**
+  - **AI Air Canvas** (`OpenCV`, `MediaPipe`): https://github.com/1Yosh1/ai-air-canvas
+  - **Financial Sentiment Analyzer** (`HuggingFace Transformers`, `NLP`): https://github.com/1Yosh1/financial-sentiment-analyzer
+  - **Credit Scoring Model** (`XGBoost`, `scikit-learn`, `SHAP`): https://github.com/1Yosh1/credit-scoring-project
+  - **Maritime Project** (`Python`, `PostgreSQL`, `Routing Algorithms`): https://github.com/1Yosh1/maritime-project
+  - **IoT Air Quality Monitor** (`Python`, `SQLite`, `IoT Pipelines`): https://github.com/1Yosh1/database-assignment
+
+## Active Works in Progress (Drawer 3 — WIP)
+
+- **3D Portfolio Website:** Low-poly 3D workstation, Eyoas-DOS CRT, accessible dock, and zero-config Vercel deploy.
+- **SecureGame v2:** Multiplayer attack/defend scenarios and custom WebAuthn ceremony.
+- **AI Second Brain Wiki:** Karpathy-style Markdown knowledge base for 94%+ token context efficiency.
+- **GEOINT Transfer Learning Expansion:** Extending multispectral crop and fallow land detection across East African basins.
+
+## Navigation & Accessibility
+
+- Global keyboard shortcuts `1`, `2`, `3`, and `4` open `PROJECTS`, `SKILLS`, `WIP`, and `CONTACT` drawers directly.
+- Includes a persistent screen-reader heading, `44x44px` quick-access dock, `prefers-reduced-motion` support, and a full 2D non-WebGL fallback interface.
+
+## Key URLs
+
+- **Portfolio Home:** https://portfolio-final-1yosh1.vercel.app/
+- **Sitemap:** https://portfolio-final-1yosh1.vercel.app/sitemap.xml
+- **Source Repository:** https://github.com/1Yosh1/portfolio-final
